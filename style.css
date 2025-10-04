@@ -16,14 +16,15 @@ body {
     text-align: center;
 }
 
-/* Estilo para a mensagem de erro */
+
 #mensagemErro {
-    color: red; /* Define a cor do texto como vermelha */
+    color: red; 
     font-weight: bold;
-    min-height: 20px; /* Garante que o layout não "pule" quando a mensagem aparece */
+    min-height: 20px; 
 }
 
 button {
     padding: 10px 20px;
     cursor: pointer;
+
 }
